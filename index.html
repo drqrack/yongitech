@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Yongi Technologies</title>
+<meta name="claude:search" content="Portfolio website for Yongi Technologies, a software development company. Shows its projects with screenshots, what it builds, and an enquiry form that prepares an email. White or navy ground with a large pixel Y logo that scatters under the pointer, and full-width colour bands for each project.">
+<meta name="description" content="Yongi Technologies designs and builds websites, customer portals and ordering apps. See our work and start a project.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1e32);--ink:light-dark(#0e2a45,#f2f7fb);--soft:light-dark(#46596c,#b3c4d4);--line:light-dark(#c9d5e0,#2c465f);--blue:light-dark(#2272aa,#6cb6e8);--pad:clamp(20px,5vw,72px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}h1,h2{font-weight:700;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,52px)}
+a{color:inherit;text-underline-offset:.25em}img{display:block;max-width:100%}
+.wrap{max-width:1384px;margin:auto;padding-inline:var(--pad)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:12px 26px;border:0;font:600 17px/1.2 Montserrat,Arial,sans-serif;text-decoration:none;cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:24px}
+.logo img{width:clamp(150px,17vw,212px);height:auto}
+.logo .d{display:none}
+:root[data-theme=dark] .logo .l{display:none}:root[data-theme=dark] .logo .d{display:block}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo .l{display:none}:root:not([data-theme=light]) .logo .d{display:block}}
+nav{display:flex;gap:clamp(18px,3vw,40px);font-weight:600;font-size:16px}
+nav a{text-decoration:none;padding-block:12px}nav a:hover{text-decoration:underline}
+@media(max-width:640px){nav .opt{display:none}}
+.hero{position:relative;overflow:clip}
+#y{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.in{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;min-height:min(700px,calc(100svh - 96px))}
+.say{align-self:center;padding-block:32px 72px}
+h1{font-size:clamp(38px,5.4vw,72px)}
+.say p{margin:26px 0 34px;max-width:33em;font-size:clamp(17px,1.5vw,20px);color:var(--soft)}
+.say .btn{background:var(--ink);color:var(--bg)}.say .btn:hover{background:var(--blue)}
+@media(max-width:760px){.in{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}.say{padding-block:28px 24px}.slot{height:min(78vw,380px)}}
+</style>
+<div class="hero" id="top">
+  <canvas id="y" aria-hidden="true"></canvas>
+  <header class="top wrap">
+    <a class="logo" href="#top" aria-label="Yongi Technologies, top of page"><img class="l" src="images/logo.png" width="720" height="195" alt=""><img class="d" src="images/logo-on-dark.png" width="720" height="195" alt=""></a>
+    <nav aria-label="Main"><a href="#work">Work</a><a class="opt" href="#build">What we build</a><a href="#contact">Contact</a></nav>
+  </header>
+  <div class="in wrap">
+    <div class="say">
+      <h1>We build the software behind your business</h1>
+      <p>Yongi Technologies designs and develops websites and apps. People use them to ship cargo from China, order dinner to their table and pay from their phone.</p>
+      <a class="btn" href="#contact">Start a project</a>
+    </div>
+    <div class="slot"></div>
+  </div>
+</div>
+
+<style>
+.job{background:var(--f);color:var(--i);overflow:clip;padding-block:clamp(56px,8vw,112px)}
+.job .wrap{display:grid;gap:clamp(36px,6vw,96px);align-items:center}
+.job.desktop .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.job.phone .wrap{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+.job .sum{margin-top:22px;font-size:clamp(17px,1.4vw,19px)}
+.job ul{list-style:none;padding:0;margin:28px 0 34px}
+.job li{position:relative;padding:0 0 12px 28px}
+.job li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;background:var(--a)}
+.job .btn{background:var(--a);color:var(--f)}.job .btn:hover{text-decoration:underline}
+.desktop .pics{position:relative;margin-right:calc(-1*max(var(--pad),(100vw - 1384px)/2 + var(--pad)));padding-bottom:22%}
+.desktop .pics img:first-child{width:100%}
+.desktop .pics img+img{position:absolute;left:-7%;bottom:0;width:37%;border:6px solid var(--f)}
+.phone .pics{order:-1;display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2.4vw,32px);max-width:640px}
+.phone .pics img{width:100%;border-radius:clamp(18px,2.4vw,30px);border:2px solid #4a463d}
+.phone .pics img+img{margin-top:22%}
+@media(max-width:860px){.job.desktop .wrap,.job.phone .wrap{grid-template-columns:minmax(0,1fr)}.phone .pics{order:0}.desktop .pics img+img{left:0}}
+</style>
+<main>
+<div id="work"></div>
+<noscript><p class="wrap">Our work: <a href="https://clinetteshipping.com">Clinette Shipping &amp; Logistics</a> and <a href="https://starex.edonkor.dev">The Star Experience</a>.</p></noscript>
+
+<style>
+.build{padding-block:clamp(64px,9vw,128px)}
+.build h2{max-width:14em;margin-bottom:clamp(32px,5vw,64px)}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px clamp(36px,6vw,96px);padding-block:26px;border-top:1px solid var(--line)}
+.row h3{font-size:clamp(21px,2vw,26px);line-height:1.25;letter-spacing:-.015em}
+.row p{color:var(--soft);max-width:38em}.row a{color:var(--blue);font-weight:600}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="build wrap" id="build">
+  <h2>What we can build for you</h2>
+  <div class="row"><h3>Company websites</h3><p>A clear home for your business that explains what you do and turns visitors into enquiries. <a href="#clinette">See Clinette</a></p></div>
+  <div class="row"><h3>Customer portals and tracking</h3><p>Sign-ins, request forms and status pages, so customers find their own answers day or night. <a href="#clinette">See Clinette</a></p></div>
+  <div class="row"><h3>Ordering and mobile money</h3><p>Menus, baskets and MoMo payment that work on the phone already in your customer’s hand. <a href="#star-experience">See The Star Experience</a></p></div>
+  <div class="row"><h3>Staff tools</h3><p>Private screens where your team handles what comes in, kept apart from what customers see. <a href="#star-experience">See The Star Experience</a></p></div>
+</section>
+</main>
+
+<style>
+.contact{background:#1b5682;color:#fff;padding-block:clamp(64px,9vw,120px)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(36px,6vw,96px)}
+.contact h2+p{margin:22px 0 30px;max-width:30em}
+.mail{display:inline-block;font-weight:700;font-size:clamp(17px,1.6vw,21px);overflow-wrap:anywhere;padding-block:8px}
+.contact form{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contact label{display:block;font-weight:600;font-size:16px}
+.wide{grid-column:1/-1}
+.contact input,.contact select,.contact textarea{display:block;width:100%;min-height:52px;margin-top:8px;padding:13px 15px;border:0;border-radius:0;background:#fff;color:#0e2a45;color-scheme:light;font:500 16px/1.4 Montserrat,Arial,sans-serif}
+.contact textarea{min-height:150px;resize:vertical}
+.acts{display:flex;flex-wrap:wrap;gap:14px}
+.contact .btn{background:#0e2a45;color:#fff}.contact .btn:hover{background:#091c2f}
+.contact .btn.alt{background:none;box-shadow:inset 0 0 0 2px #fff}.contact .btn.alt:hover{background:#ffffff24}
+#say{min-height:1.6em}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.contact form{grid-template-columns:minmax(0,1fr)}}
+footer{background:#0b1e32;color:#dbe7f1;padding-block:44px;font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
+footer img{width:170px;height:auto}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Tell us what you need built</h2>
+    <p>Say what your business does, what the software should do, and when you need it. A few sentences is enough to start.</p>
+    <a class="mail" href="mailto:technologiesyongi@gmail.com">technologiesyongi@gmail.com</a>
+  </div>
+  <form id="form">
+    <label>Your name<input id="who" name="name" autocomplete="name" required></label>
+    <label>What you need<select id="kind" name="kind"><option>Company website</option><option>Customer portal or tracking</option><option>Ordering or payments</option><option>Staff tools</option><option>Something else</option></select></label>
+    <label class="wide">About the project<textarea id="about" name="about" required></textarea></label>
+    <div class="acts wide"><button class="btn" type="submit">Open in your email app</button><button class="btn alt" type="button" id="copy">Copy message</button></div>
+    <p class="wide" id="say" role="status"></p>
+  </form>
+</div></section>
+<footer><div class="wrap"><img src="images/logo-on-dark.png" width="720" height="195" alt="Yongi Technologies" loading="lazy"><span>© <span id="yr">2026</span> Yongi Technologies</span></div></footer>
+
+<script src="projects.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+$('#yr').textContent=new Date().getFullYear();
+
+/* Projects, from projects.js */
+$('#work').innerHTML=PROJECTS.map(p=>`<section class="job ${p.layout==='phone'?'phone':'desktop'}" id="${esc(p.id)}" style="--f:${esc(p.field)};--i:${esc(p.ink)};--a:${esc(p.accent||p.ink)}"><div class="wrap">
+<div><h2>${esc(p.name)}</h2><p class="sum">${esc(p.summary)}</p><ul>${p.does.map(d=>`<li>${esc(d)}</li>`).join('')}</ul><a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.link)}</a></div>
+<div class="pics">${p.shots.slice(0,2).map(s=>`<img src="${esc(s.src)}" alt="${esc(s.alt)}">`).join('')}</div></div></section>`).join('');
+
+/* Enquiry: prepares an email, sends nothing by itself */
+const TO='technologiesyongi@gmail.com',form=$('#form'),note=$('#say');
+const subject=()=>`${$('#kind').value}: enquiry from ${$('#who').value.trim()}`;
+form.addEventListener('submit',e=>{e.preventDefault();
+  location.href=`mailto:${TO}?subject=${encodeURIComponent(subject())}&body=${encodeURIComponent($('#about').value)}`;
+  note.textContent=`Press send in your email app to reach us. If nothing opened, copy the message and email it to ${TO}.`});
+$('#copy').addEventListener('click',async()=>{if(!form.reportValidity())return;
+  try{await navigator.clipboard.writeText(`To: ${TO}\nSubject: ${subject()}\n\n${$('#about').value}`);note.textContent=`Copied. Paste it into an email to ${TO}.`}
+  catch{note.textContent=`Your browser blocked copying. Select the text above and email it to ${TO}.`}});
+
+/* The Y: the logo cut into tiles that scatter up and to the right */
+const cv=$('#y'),cx=cv.getContext('2d'),hero=$('.hero'),slot=$('.slot'),still=matchMedia('(prefers-reduced-motion:reduce)'),night=matchMedia('(prefers-color-scheme:dark)');
+const L=[[93,429],[467,429],[933,1138],[933,1866],[653,1866],[653,1250]],R=[[1232,429],[1530,429],[989,1194],[989,802]];
+let art,tiles=[],box,T=1,raf=0,ptr=null,W=0,H=0;
+const dark=()=>{const t=document.documentElement.dataset.theme;return t?t==='dark':night.matches};
+function build(){
+  const d=Math.min(devicePixelRatio||1,2),h=hero.getBoundingClientRect(),s=slot.getBoundingClientRect();
+  W=cv.width=Math.round(h.width*d);H=cv.height=Math.round(h.height*d);
+  const top=s.top-h.top,k=Math.min(s.width/1746,(h.height-top+(innerWidth>760?40:0))/1773)*d;
+  const w=Math.ceil(1760*k),ht=Math.ceil(1773*k);
+  box={x:Math.round((s.right-h.left)*d-w),y:H-ht+2};
+  art=document.createElement('canvas');art.width=w;art.height=ht;
+  const g=art.getContext('2d'),n=dark();g.scale(k,k);g.translate(-93,-93);
+  const fill=(pts,x0,y0,x1,y1,a,b)=>{const q=g.createLinearGradient(x0,y0,x1,y1);q.addColorStop(0,a);q.addColorStop(1,b);g.fillStyle=q;g.beginPath();pts.forEach(p=>g.lineTo(...p));g.fill()};
+  fill(L,93,600,1100,1700,n?'#ffffff':'#0f2b46',n?'#d5e5f2':'#1f5f8c');
+  fill(R,989,1194,1500,429,n?'#3a92cf':'#2a7fba',n?'#6cb6e8':'#4fa2da');
+  [[1605,93,65,n?'#7f93a9':'#a8b7c7'],[1755,93,84,n?'#3a92cf':'#2a7fba'],[1605,242,112,n?'#6cb6e8':'#4fa2da']].forEach(([x,y,z,c])=>{g.fillStyle=c;g.fillRect(x,y,z,z)});
+  T=Math.max(6,Math.round(46*k));tiles=[];
+  const px=g.getImageData(0,0,w,ht).data;
+  for(let y=0;y<ht;y+=T)for(let x=0;x<w;x+=T){let on=0;
+    for(let j=y;j<Math.min(y+T,ht)&&!on;j+=2)for(let i=x;i<Math.min(x+T,w);i+=2)if(px[(j*w+i)*4+3]){on=1;break}
+    if(on)tiles.push({x,y,dx:0,dy:0,vx:0,vy:0,r:Math.random()})}
+  rest();
+}
+function rest(){cx.clearRect(0,0,W,H);cx.drawImage(art,box.x,box.y)}
+function step(){
+  let busy=false;cx.clearRect(0,0,W,H);
+  const rad=T*4.2;
+  for(const t of tiles){
+    if(ptr){const ax=box.x+t.x+T/2+t.dx-ptr.x,ay=box.y+t.y+T/2+t.dy-ptr.y,m=Math.hypot(ax,ay);
+      if(m<rad){const f=(1-m/rad)*T*.13;t.vx+=f*(ax/(m||1)+.7)*(.5+t.r);t.vy+=f*(ay/(m||1)-.7)*(.5+t.r)}}
+    t.vx=(t.vx-t.dx*.018)*.86;t.vy=(t.vy-t.dy*.018)*.86;t.dx+=t.vx;t.dy+=t.vy;
+    if(Math.abs(t.dx)+Math.abs(t.dy)+Math.abs(t.vx)+Math.abs(t.vy)>.6)busy=true;else t.dx=t.dy=0;
+    const w=Math.min(T,art.width-t.x),h=Math.min(T,art.height-t.y);
+    cx.drawImage(art,t.x,t.y,w,h,Math.round(box.x+t.x+t.dx),Math.round(box.y+t.y+t.dy),w,h);
+  }
+  if(busy||ptr)raf=requestAnimationFrame(step);else{raf=0;rest()}
+}
+const go=()=>{if(!raf&&!still.matches)raf=requestAnimationFrame(step)};
+hero.addEventListener('pointermove',e=>{const h=hero.getBoundingClientRect(),d=W/h.width;ptr={x:(e.clientX-h.left)*d,y:(e.clientY-h.top)*d};go()});
+for(const n of['pointerleave','pointercancel','pointerup'])hero.addEventListener(n,()=>ptr=null);
+build();
+const sizes=new ResizeObserver(()=>{const h=hero.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);if(Math.round(h.width*d)!==W||Math.round(h.height*d)!==H)build()});sizes.observe(hero);
+const themes=new MutationObserver(build);themes.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});night.addEventListener('change',build);
+/* On arrival the upper right tiles settle into place once */
+if(!still.matches){for(const t of tiles){const f=Math.max(0,(t.x/art.width)*1.1-(t.y/art.height)*.7+.1);t.dx=f*T*9*t.r;t.dy=-f*T*7*(1-t.r*.6)}go()}
+if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
