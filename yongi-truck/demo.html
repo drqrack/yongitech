@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yongi truck demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap">
+<link rel="stylesheet" href="yongi-truck.css">
+<style>body{margin:0;background:#fff;color:#0e2a45;font:500 17px/1.6 Montserrat,Arial,sans-serif}body.dark{background:#0b1e32;color:#f2f7fb}h1{font-size:clamp(38px,5.4vw,72px);line-height:1.08;margin:0 0 24px}section{padding:80px 0 0}section h2{padding-inline:var(--yt-pad);margin:0}button{font:inherit;padding:10px 18px}</style></head><body>
+<div class="yt-hero" id="hero">
+  <div class="yt-in">
+    <div class="yt-say"><h1>We build the software behind your business</h1><button class="yt-pause" id="pause">Pause the truck</button> <button id="theme">Switch light or dark</button></div>
+    <div class="yt-slot" aria-hidden="true"></div>
+    <div class="yt-lot" aria-hidden="true"></div>
+  </div>
+</div>
+<section style="background:#f97a16;color:#0d1c45"><h2>A section on orange</h2><div class="yt-yard" id="a" aria-hidden="true"></div></section>
+<section style="background:#0c0b09;color:#f6f1e7"><h2>A section on black</h2><div class="yt-yard" id="b" aria-hidden="true"></div></section>
+<script type="module">
+import { mountHero, mountYard, setPaused, isPaused } from './yongi-truck.js';
+const $=id=>document.getElementById(id);
+window.stop=mountHero($('hero'));
+mountYard($('a'),{word:'Shipped',colors:{cab:'#0d1c45',bed:'#ffffff',wheel:'#0d1c45',from:'#0d1c45',to:'#0d1c45'}});
+mountYard($('b'),{word:'Served',colors:{cab:'#fbd914',bed:'#f6f1e7',wheel:'#f6f1e7',from:'#f6f1e7',to:'#fbd914'}});
+$('pause').onclick=e=>{setPaused(!isPaused());e.target.textContent=isPaused()?'Start the truck':'Pause the truck'};
+$('theme').onclick=()=>document.body.classList.toggle('dark');
+</script></body></html>

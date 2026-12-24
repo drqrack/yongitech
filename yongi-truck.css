@@ -1,0 +1,26 @@
+/* Layout the truck needs. --yt-yard is the height of the strip it drives on,
+   --yt-pad is the space at the page edge: set it to match your own layout. */
+:root { --yt-yard: clamp(104px, 12vw, 164px); --yt-pad: clamp(20px, 5vw, 72px); }
+
+/* Opening section */
+.yt-hero { position: relative; overflow: clip; }
+.yt-hero > :not(canvas) { position: relative; z-index: 1; }
+.yt-hero > .yt-in {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px;
+  min-height: min(700px, calc(100svh - 96px));
+  max-width: 1384px; margin-inline: auto; padding-inline: var(--yt-pad); box-sizing: border-box;
+}
+.yt-say { align-self: center; padding-block: 24px calc(var(--yt-yard) + 28px); }
+.yt-lot { position: absolute; left: var(--yt-pad); bottom: 0; height: var(--yt-yard); width: calc(55% - var(--yt-pad)); pointer-events: none; }
+
+/* Strip at the bottom of any other section */
+.yt-yard { position: relative; box-sizing: border-box; height: var(--yt-yard); margin-top: clamp(28px, 4vw, 56px);
+  padding-inline: max(var(--yt-pad), calc((100vw - 1384px) / 2 + var(--yt-pad))); }
+
+@media (max-width: 760px) {
+  .yt-hero > .yt-in { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 0; }
+  .yt-say { padding-block: 28px 24px; }
+  .yt-slot { height: min(41vw, 300px); margin-bottom: calc(var(--yt-yard) + 6px); }
+  .yt-lot { width: calc(100% - 2 * var(--yt-pad)); }
+}
+@media (prefers-reduced-motion: reduce) { .yt-pause { display: none; } }
