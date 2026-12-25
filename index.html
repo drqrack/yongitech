@@ -121,9 +121,7 @@ h1{font-size:clamp(38px,5.4vw,72px)}
 </div>
 
 <style>
-.job{position:relative;background:var(--f);color:var(--i);overflow:clip;padding-top:clamp(56px,8vw,112px);padding-bottom:0;transform-origin:50% 0;box-shadow:0 -12px 40px rgba(0,0,0,.14)}
-.job:not(:has(.yt-yard)){padding-bottom:clamp(56px,8vw,112px)}
-.job>.yt-yard{z-index:2}
+.job{position:relative;background:var(--f);color:var(--i);overflow:clip;padding-block:clamp(56px,8vw,112px);transform-origin:50% 0;box-shadow:0 -12px 40px rgba(0,0,0,.14)}
 .job>.wrap{position:relative;z-index:2;display:grid;gap:clamp(36px,6vw,96px);align-items:center;will-change:transform,opacity}
 .job.sticky-card{position:sticky;top:var(--st,0px)}
 .job::after{content:"";position:absolute;inset:0;background:#000;opacity:var(--dim,0);pointer-events:none;z-index:3}
@@ -155,7 +153,7 @@ h1{font-size:clamp(38px,5.4vw,72px)}
 <noscript><p class="wrap">Our work: <a href="https://clinetteshipping.com">Clinette Shipping &amp; Logistics</a> and <a href="https://starex.edonkor.dev">The Star Experience</a>.</p></noscript>
 
 <style>
-.build{position:relative;z-index:20;background:var(--bg);padding-top:clamp(64px,9vw,128px);padding-bottom:0;overflow-x:clip;box-shadow:0 -12px 40px rgba(0,0,0,.1)}
+.build{position:relative;z-index:20;background:var(--bg);padding-block:clamp(64px,9vw,128px);overflow-x:clip;box-shadow:0 -12px 40px rgba(0,0,0,.1)}
 .build h2{max-width:14em;margin-bottom:clamp(32px,5vw,64px)}
 .row{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px clamp(36px,6vw,96px);padding-block:26px;transition:padding-left .4s var(--ease-out),background-color .35s var(--ease-ui)}
 .row::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:var(--line);transform-origin:0 50%;transform:scaleX(1);transition:transform .85s var(--ease-out) var(--d,0ms)}
@@ -174,11 +172,11 @@ html.anim-ready .row:not(.is-in)::before{transform:scaleX(0)}
   <div class="row slidetop" style="--d:80ms"><h3>Customer portals and tracking</h3><p>Sign-ins, request forms and status pages, so customers find their own answers day or night. <a href="#clinette">See Clinette</a></p></div>
   <div class="row slidetop" style="--d:160ms"><h3>Ordering and mobile money</h3><p>Menus, baskets and MoMo payment that work on the phone already in your customer’s hand. <a href="#star-experience">See The Star Experience</a></p></div>
   <div class="row slidetop" style="--d:240ms"><h3>Staff tools</h3><p>Private screens where your team handles what comes in, kept apart from what customers see. <a href="#star-experience">See The Star Experience</a></p></div>
-</div><div class="yt-yard" aria-hidden="true"></div></section>
+</div></section>
 </main>
 
 <style>
-.contact{position:relative;z-index:21;background:#1b5682;color:#fff;padding-top:clamp(64px,9vw,120px);padding-bottom:0;overflow-x:clip;box-shadow:0 -12px 40px rgba(0,0,0,.14)}
+.contact{position:relative;z-index:21;background:#1b5682;color:#fff;padding-block:clamp(64px,9vw,120px);overflow-x:clip;box-shadow:0 -12px 40px rgba(0,0,0,.14)}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(36px,6vw,96px)}
 .contact h2+p{margin:22px 0 30px;max-width:30em}
 .mail{display:inline-block;font-weight:700;font-size:clamp(17px,1.6vw,21px);overflow-wrap:anywhere;padding-block:8px;text-decoration:none;border-bottom:2px solid rgba(255,255,255,.45);transition:border-color .3s var(--ease-ui)}
@@ -212,7 +210,7 @@ footer img{width:170px;height:auto}
     <div class="acts wide"><button class="btn" type="submit">Open in your email app</button><button class="btn alt" type="button" id="copy">Copy message</button></div>
     <p class="wide" id="say" role="status"></p>
   </form>
-</div><div class="yt-yard" aria-hidden="true"></div></section>
+</div></section>
 <footer><div class="wrap fadein"><img src="images/logo-on-dark.png" width="720" height="195" alt="Yongi Technologies" loading="lazy"><span>© <span id="yr">2026</span> Yongi Technologies</span></div></footer>
 
 <script src="projects.js"></script>
@@ -224,7 +222,7 @@ $('#yr').textContent=new Date().getFullYear();
 /* Projects, from projects.js */
 $('#work').innerHTML=PROJECTS.map((p,idx)=>`<section class="job ${p.layout==='phone'?'phone':'desktop'}" id="${esc(p.id)}" data-idx="${idx}" style="--f:${esc(p.field)};--i:${esc(p.ink)};--a:${esc(p.accent||p.ink)};z-index:${idx+2}"><div class="wrap">
 <div><h2 class="new-animate">${esc(p.name)}</h2><p class="sum slidetop" style="--d:110ms">${esc(p.summary)}</p><ul>${p.does.map((d,i)=>`<li class="slidetop" style="--d:${170+i*65}ms">${esc(d)}</li>`).join('')}</ul><a class="btn slidetop" style="--d:${210+p.does.length*65}ms" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.link)}</a></div>
-<div class="pics">${p.shots.slice(0,2).map((s,i)=>`<div class="shot pic-reveal" data-parallax="${i===0?'-18':'28'}" style="--d:${100+i*140}ms"><a href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="Open ${esc(p.short)}"><img src="${esc(s.src)}" alt="${esc(s.alt)}"></a></div>`).join('')}</div></div><div class="yt-yard" aria-hidden="true"></div></section>`).join('');
+<div class="pics">${p.shots.slice(0,2).map((s,i)=>`<div class="shot pic-reveal" data-parallax="${i===0?'-18':'28'}" style="--d:${100+i*140}ms"><a href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="Open ${esc(p.short)}"><img src="${esc(s.src)}" alt="${esc(s.alt)}"></a></div>`).join('')}</div></div></section>`).join('');
 
 /* Enquiry: prepares an email, sends nothing by itself */
 const TO='technologiesyongi@gmail.com',form=$('#form'),note=$('#say');
@@ -406,24 +404,13 @@ if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrol
 }
 </script>
 <script type="module">
-  import { mountHero, mountYard, setPaused, isPaused } from './yongi-truck.js';
+  import { mountHero, setPaused, isPaused } from './yongi-truck.js';
 
   const heroEl = document.getElementById('top');
   if (heroEl) {
     mountHero(heroEl, {
       words: ['Websites', 'Portals', 'Tracking', 'Ordering', 'Apps']
     });
-  }
-
-  const yards = [
-    ['#clinette .yt-yard', { word: 'Shipped', colors: { cab: '#0d1c45', bed: '#ffffff', wheel: '#0d1c45', from: '#0d1c45', to: '#0d1c45' } }],
-    ['#star-experience .yt-yard', { word: 'Served', colors: { cab: '#fbd914', bed: '#f6f1e7', wheel: '#f6f1e7', from: '#f6f1e7', to: '#fbd914' } }],
-    ['#build .yt-yard', { word: 'Your idea' }],
-    ['#contact .yt-yard', { word: 'Say hello', colors: { cab: '#8fd0ff', bed: '#ffffff', wheel: '#0e2a45', from: '#ffffff', to: '#8fd0ff' } }]
-  ];
-  for (const [sel, opts] of yards) {
-    const el = document.querySelector(sel);
-    if (el) mountYard(el, opts);
   }
 
   const button = document.getElementById('truck');
