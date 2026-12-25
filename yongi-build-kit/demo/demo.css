@@ -1,0 +1,8 @@
+/* Only for the demo pages. Your site keeps its own styles */
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#0e2a45;font:500 17px/1.6 Montserrat,Arial,sans-serif}
+header,main{max-width:1280px;margin:auto;padding:24px clamp(20px,5vw,64px)}header{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:center;justify-content:space-between}
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;font-weight:600}a{color:inherit}h1{font-size:clamp(36px,5vw,60px);line-height:1.08;letter-spacing:-.025em;margin:32px 0 16px;max-width:14em}h2{font-size:30px;margin:0 0 10px}h3{font-size:21px}
+.lead{max-width:36em;margin:0 0 28px}.go{display:inline-block;min-height:50px;padding:12px 24px;border:0;background:#0e2a45;color:#fff;font:600 16px/1.6 Montserrat,Arial,sans-serif;text-decoration:none;cursor:pointer}.go[aria-pressed=true]{background:#2272aa}
+.case{display:grid;grid-template-columns:7fr 5fr;gap:40px;align-items:center;margin:64px 0}.case img{width:100%;display:block}.case.b{grid-template-columns:5fr 7fr}.case.b .shots{display:flex;gap:16px}.case.b img{width:50%}
+.talk{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:24px}label{display:block;font-weight:600;margin-bottom:18px}input,textarea{display:block;width:100%;margin-top:6px;padding:13px;border:2px solid #8fa5b8;background:#fff;font:500 16px/1.4 Montserrat,Arial,sans-serif}textarea{min-height:140px}
+@media(max-width:760px){.case,.case.b,.talk{grid-template-columns:minmax(0,1fr)}}

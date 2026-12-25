@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>About — Yongi Technologies</title>
+<meta name="description" content="How Yongi Technologies designs and develops websites, portals and ordering apps.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="yongi-build.css">
+<link rel="stylesheet" href="yongi-transition.css">
+<link rel="stylesheet" href="site.css">
+<style>
+.merge-section{padding-block:clamp(16px,3vw,40px) clamp(56px,8vw,112px)}
+.yb-merge li h3{font-size:clamp(20px,2vw,24px);line-height:1.25}
+.yb-merge li p{color:var(--soft);font-size:16px}
+.cta-band{padding-block:clamp(48px,6vw,84px);border-top:1px solid var(--line)}
+.cta-band .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
+</style></head><body>
+
+<div class="top-shell">
+  <header class="top wrap">
+    <a class="logo" href="index.html" aria-label="Yongi Technologies, homepage"><img class="l" src="images/logo.png" width="720" height="195" alt=""><img class="d" src="images/logo-on-dark.png" width="720" height="195" alt=""></a>
+    <nav aria-label="Main"><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html" aria-current="page">About</a><a href="contact.html">Contact</a></nav>
+  </header>
+</div>
+
+<main>
+  <section class="intro wrap">
+    <h1>Design and code, merged</h1>
+    <p class="lead">Yongi Technologies designs and develops the software behind businesses — from shipping cargo out of China to taking dinner orders and MoMo payments at the table. Every project runs on two branches that meet in the middle.</p>
+  </section>
+
+  <section class="merge-section wrap" aria-label="How we build">
+    <div class="yb-merge" id="merge">
+      <ol class="yb-left">
+        <li><h3>Understand the business</h3><p>What your customers need to book, track, order or pay for — without calling the office.</p></li>
+        <li><h3>Shape the screens</h3><p>Clear pages and simple flows for both customers on their phones and staff at their desks.</p></li>
+        <li><h3>Check before building</h3><p>Walk through every screen early so changes stay quick and straightforward.</p></li>
+      </ol>
+      <ol class="yb-right">
+        <li><h3>Plan the moving parts</h3><p>Sign-ins, request forms, tracking numbers, menus and MoMo payments mapped out upfront.</p></li>
+        <li><h3>Build working software</h3><p>Separate customer-facing pages and private staff screens, built in clean, maintainable pieces.</p></li>
+        <li><h3>Test on real phones</h3><p>Make sure ordering, forms and tracking work smoothly on the phone already in your customer’s hand.</p></li>
+      </ol>
+      <div class="yb-mark"></div>
+      <ol class="yb-main">
+        <li><h3>Launch</h3><p>Design and code go live together as one fast, dependable website or app.</p></li>
+        <li><h3>Keep it running</h3><p>Updates and new features as your business and customer needs grow.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>See what we have built</h2>
+      <div class="acts">
+        <a class="btn alt" href="work.html">Browse our work</a>
+        <a class="btn" href="contact.html">Start a project</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><img src="images/logo-on-dark.png" width="720" height="195" alt="Yongi Technologies" loading="lazy"><span>© <span id="yr">2026</span> Yongi Technologies</span></div></footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+<script type="module">
+import { mountMerge } from './yongi-build.js';
+mountMerge(document.getElementById('merge'));
+</script>
+</body></html>

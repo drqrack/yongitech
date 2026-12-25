@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Services — Yongi Technologies</title>
+<meta name="description" content="Company websites, customer portals and tracking, ordering and mobile money, and staff tools built by Yongi Technologies.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="yongi-build.css">
+<link rel="stylesheet" href="yongi-transition.css">
+<link rel="stylesheet" href="site.css">
+<style>
+.bench-wrap{padding-bottom:clamp(48px,7vw,96px)}
+.build{padding-block:clamp(48px,7vw,96px);border-top:1px solid var(--line)}
+.build h2{max-width:14em;margin-bottom:clamp(28px,4vw,56px)}
+.row{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px clamp(36px,6vw,96px);padding-block:26px;border-top:1px solid var(--line);transition:padding-left .35s var(--ease-out)}
+.row:hover{padding-left:12px}
+.row h3{font-size:clamp(21px,2vw,26px);line-height:1.25;letter-spacing:-.015em;transition:color .3s var(--ease-ui)}
+.row:hover h3{color:var(--blue)}
+.row p{color:var(--soft);max-width:38em}
+.row a{color:var(--blue);font-weight:600;white-space:nowrap}
+.row a::after{content:" ↗";display:inline-block;transition:transform .3s var(--ease-out)}
+.row a:hover::after{transform:translate(3px,-3px)}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}.row:hover{padding-left:0}}
+.cta-band{padding-block:clamp(48px,6vw,84px);border-top:1px solid var(--line)}
+.cta-band .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
+</style></head><body>
+
+<div class="top-shell">
+  <header class="top wrap">
+    <a class="logo" href="index.html" aria-label="Yongi Technologies, homepage"><img class="l" src="images/logo.png" width="720" height="195" alt=""><img class="d" src="images/logo-on-dark.png" width="720" height="195" alt=""></a>
+    <nav aria-label="Main"><a href="work.html">Work</a><a href="services.html" aria-current="page">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  </header>
+</div>
+
+<main>
+  <section class="intro wrap">
+    <h1>What we can build for you</h1>
+    <p class="lead">The code on the dark side is real. As each line types itself, the interface beside it takes shape — then drag any number or press any colour to change it.</p>
+  </section>
+
+  <section class="bench-wrap wrap" aria-label="Interactive build preview">
+    <div id="bench"></div>
+  </section>
+
+  <section class="build wrap" id="build">
+    <h2>Services we deliver</h2>
+    <div class="row"><h3>Company websites</h3><p>A clear home for your business that explains what you do and turns visitors into enquiries. <a href="work.html#clinette">See Clinette</a></p></div>
+    <div class="row"><h3>Customer portals and tracking</h3><p>Sign-ins, request forms and status pages, so customers find their own answers day or night. <a href="work.html#clinette">See Clinette</a></p></div>
+    <div class="row"><h3>Ordering and mobile money</h3><p>Menus, baskets and MoMo payment that work on the phone already in your customer’s hand. <a href="work.html#star-experience">See The Star Experience</a></p></div>
+    <div class="row"><h3>Staff tools</h3><p>Private screens where your team handles what comes in, kept apart from what customers see. <a href="work.html#star-experience">See The Star Experience</a></p></div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Tell us what your software should do</h2>
+      <a class="btn" href="contact.html">Start a project</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><img src="images/logo-on-dark.png" width="720" height="195" alt="Yongi Technologies" loading="lazy"><span>© <span id="yr">2026</span> Yongi Technologies</span></div></footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+<script type="module">
+import { mountBench } from './yongi-build.js';
+mountBench(document.getElementById('bench'));
+</script>
+</body></html>

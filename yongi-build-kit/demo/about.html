@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../yongi-build.css"><link rel="stylesheet" href="../yongi-transition.css"><link rel="stylesheet" href="demo.css"></head><body>
+<header><a href="index.html"><img src="logo.png" alt="Yongi Technologies" width="190"></a><nav><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="404.html">404</a></nav></header>
+<main>
+<h1>Design and code, merged</h1><p class="lead">Every project runs on two branches. They meet in the middle.</p><div class="yb-merge" id="merge">
+<ol class="yb-left"><li><h3>Listen</h3><p>What the business does and what slows it down.</p></li><li><h3>Sketch</h3><p>Rough screens, before anyone writes code.</p></li><li><h3>Prototype</h3><p>Something to click, so changes stay cheap.</p></li></ol>
+<ol class="yb-right"><li><h3>Plan</h3><p>Data, accounts and payments, mapped out early.</p></li><li><h3>Build</h3><p>Working pieces, one at a time.</p></li><li><h3>Test</h3><p>On real phones and slow connections.</p></li></ol>
+<div class="yb-mark"></div>
+<ol class="yb-main"><li><h3>Launch</h3><p>Design and code go live as one product.</p></li><li><h3>Look after it</h3><p>Fixes and new features as the business grows.</p></li></ol></div>
+</main>
+<script type="module">
+import { mountMerge } from '../yongi-build.js';
+mountMerge(document.getElementById('merge'));
+</script></body></html>

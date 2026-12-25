@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Work</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../yongi-build.css"><link rel="stylesheet" href="../yongi-transition.css"><link rel="stylesheet" href="demo.css"></head><body>
+<header><a href="index.html"><img src="logo.png" alt="Yongi Technologies" width="190"></a><nav><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="404.html">404</a></nav></header>
+<main>
+<h1>Look inside what we build</h1><p class="lead">Turn on the X-ray and move over the page. You see the boxes, sizes and type behind it, read live from the page itself.</p>
+<button class="go" id="xray" type="button">X-ray this page</button>
+<section class="case"><img src="clinette-home.jpg" alt="Clinette home page"><div><h2>Clinette Shipping &amp; Logistics</h2><p>Air and sea cargo from China to Ghana, with online requests and tracking.</p><a class="go" href="https://clinetteshipping.com">Visit clinetteshipping.com</a></div></section>
+<section class="case b"><div class="shots"><img src="star-menu.jpg" alt="Food menu"><img src="star-order.jpg" alt="An order in progress"></div><div><h2>The Star Experience</h2><p>Guests order to their table and pay with MoMo.</p><a class="go" href="https://starex.edonkor.dev">Open the ordering app</a></div></section>
+</main>
+<script type="module">
+import { mountXray } from '../yongi-build.js';
+mountXray(document.body, { button: document.getElementById('xray') });
+</script></body></html>

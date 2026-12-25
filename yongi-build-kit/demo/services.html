@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Services</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../yongi-build.css"><link rel="stylesheet" href="../yongi-transition.css"><link rel="stylesheet" href="demo.css"></head><body>
+<header><a href="index.html"><img src="logo.png" alt="Yongi Technologies" width="190"></a><nav><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="404.html">404</a></nav></header>
+<main>
+<h1>Watch it being built, then change it</h1><p class="lead">The code on the dark side is real. As each line is typed, the interface beside it takes shape.</p><div id="bench"></div>
+</main>
+<script type="module">
+import { mountBench } from '../yongi-build.js';
+mountBench(document.getElementById('bench'));
+</script></body></html>

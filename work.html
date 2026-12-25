@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Work — Yongi Technologies</title>
+<meta name="description" content="Websites, customer portals, tracking and ordering apps built by Yongi Technologies.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="yongi-build.css">
+<link rel="stylesheet" href="yongi-transition.css">
+<link rel="stylesheet" href="site.css">
+<style>
+.job{position:relative;background:var(--f);color:var(--i);overflow:clip;padding-block:clamp(56px,8vw,112px)}
+.job>.wrap{display:grid;gap:clamp(36px,6vw,96px);align-items:center}
+.job.desktop .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.job.phone .wrap{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+.job .sum{margin-top:22px;font-size:clamp(17px,1.4vw,19px)}
+.job ul{list-style:none;padding:0;margin:28px 0 34px}
+.job li{position:relative;padding:0 0 12px 28px}
+.job li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;background:var(--a)}
+.job .btn{background:var(--a);color:var(--f)}
+.job .btn:hover{filter:brightness(1.06);background:var(--a);color:var(--f);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.desktop .pics{position:relative;margin-right:calc(-1*max(var(--pad),(100vw - 1384px)/2 + var(--pad)));padding-bottom:22%}
+.desktop .pics img:first-child{width:100%;box-shadow:0 24px 60px rgba(0,0,0,.18)}
+.desktop .pics img+img{position:absolute;left:-7%;bottom:0;width:37%;border:6px solid var(--f);box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.phone .pics{order:-1;display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2.4vw,32px);max-width:640px}
+.phone .pics img{width:100%;border-radius:clamp(18px,2.4vw,30px);border:2px solid #4a463d;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.phone .pics img+img{margin-top:22%}
+@media(max-width:860px){.job.desktop .wrap,.job.phone .wrap{grid-template-columns:minmax(0,1fr)}.phone .pics{order:0}.desktop .pics img+img{left:0}}
+.cta-band{padding-block:clamp(56px,7vw,96px);border-top:1px solid var(--line)}
+.cta-band .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
+</style></head><body>
+
+<div class="top-shell">
+  <header class="top wrap">
+    <a class="logo" href="index.html" aria-label="Yongi Technologies, homepage"><img class="l" src="images/logo.png" width="720" height="195" alt=""><img class="d" src="images/logo-on-dark.png" width="720" height="195" alt=""></a>
+    <nav aria-label="Main"><a href="work.html" aria-current="page">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  </header>
+</div>
+
+<main>
+  <section class="intro wrap">
+    <h1>Look inside what we build</h1>
+    <p class="lead">Websites, customer portals, shipment tracking and ordering apps used every day. Turn on the X-ray lens to inspect the real boxes, sizes and type behind this page.</p>
+    <div class="acts">
+      <button class="btn alt" id="xray" type="button">X-ray this page</button>
+    </div>
+  </section>
+
+  <div id="work"></div>
+  <noscript><p class="wrap">Our work: <a href="https://clinetteshipping.com">Clinette Shipping &amp; Logistics</a> and <a href="https://starex.edonkor.dev">The Star Experience</a>.</p></noscript>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Need something similar built?</h2>
+      <a class="btn" href="contact.html">Start a project</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><img src="images/logo-on-dark.png" width="720" height="195" alt="Yongi Technologies" loading="lazy"><span>© <span id="yr">2026</span> Yongi Technologies</span></div></footer>
+
+<script src="projects.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+$('#yr').textContent=new Date().getFullYear();
+
+$('#work').innerHTML=PROJECTS.map(p=>`<section class="job ${p.layout==='phone'?'phone':'desktop'}" id="${esc(p.id)}" style="--f:${esc(p.field)};--i:${esc(p.ink)};--a:${esc(p.accent||p.ink)}"><div class="wrap">
+<div><h2>${esc(p.name)}</h2><p class="sum">${esc(p.summary)}</p><ul>${p.does.map(d=>`<li>${esc(d)}</li>`).join('')}</ul><a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.link)}</a></div>
+<div class="pics">${p.shots.slice(0,2).map(s=>`<img src="${esc(s.src)}" alt="${esc(s.alt)}">`).join('')}</div></div></section>`).join('');
+if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+</script>
+<script type="module">
+import { mountXray } from './yongi-build.js';
+mountXray(document.body, { button: document.getElementById('xray') });
+</script>
+</body></html>

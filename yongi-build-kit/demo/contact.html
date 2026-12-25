@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../yongi-build.css"><link rel="stylesheet" href="../yongi-transition.css"><link rel="stylesheet" href="demo.css"></head><body>
+<header><a href="index.html"><img src="logo.png" alt="Yongi Technologies" width="190"></a><nav><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="404.html">404</a></nav></header>
+<main>
+<h1>Fill this in and watch the crane</h1><div class="talk"><form id="form"><label>Your name<input name="name" autocomplete="name" required></label><label>Your email<input name="email" type="email" autocomplete="email" required></label><label>About the project<textarea name="about" required></textarea></label><button class="go">Send message</button><p role="status" id="note"></p></form><div class="yb-crane" id="crane"></div></div>
+</main>
+<script type="module">
+import { mountCrane } from '../yongi-build.js';
+const form = document.getElementById('form'), crane = document.getElementById('crane');
+mountCrane(crane, { form });
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  // On your site: send the form first, and do this only once it has really been sent
+  crane.dispatchEvent(new Event('yb:sent'));
+  document.getElementById('note').textContent = 'This is a demo, so nothing was sent.';
+});
+</script></body></html>

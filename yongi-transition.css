@@ -1,0 +1,11 @@
+/* Optional. For sites with separate HTML pages: the next page slides in behind a slanted edge, cut at the angle of the Y.
+   Browsers without this feature simply change page as usual. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root) { animation: none; }
+  ::view-transition-new(root) { animation: yb-wipe .65s cubic-bezier(.7, 0, .2, 1); mix-blend-mode: normal; }
+  @keyframes yb-wipe {
+    from { clip-path: polygon(0 0, 0 0, -45% 100%, -45% 100%); }
+    to { clip-path: polygon(0 0, 145% 0, 100% 100%, -45% 100%); }
+  }
+}

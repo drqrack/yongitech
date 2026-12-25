@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../yongi-build.css"><link rel="stylesheet" href="../yongi-transition.css"><link rel="stylesheet" href="demo.css"></head><body>
+<header><a href="index.html"><img src="logo.png" alt="Yongi Technologies" width="190"></a><nav><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="404.html">404</a></nav></header>
+<main>
+<h1>This page has been knocked down</h1><p class="lead">Grab the ball and throw it, or head back to the homepage.</p><a class="go" href="index.html">Go to the homepage</a> <button class="go" id="swing" type="button">Swing the ball</button><div class="yb-wreck" id="wreck" aria-hidden="true"></div>
+</main>
+<script type="module">
+import { mountWreck } from '../yongi-build.js';
+mountWreck(document.getElementById('wreck'), { button: document.getElementById('swing') });
+</script></body></html>
